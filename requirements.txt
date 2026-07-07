@@ -1,0 +1,5 @@
+udi_interface>=3.0.0
+requests>=2.28.0
+paho-mqtt>=1.6.0,<2.0.0
+cryptography>=41.0.0
+websocket-client>=1.6.0

@@ -1,0 +1,11 @@
+{
+  "name": "LG ThinQ",
+  "version": "3.0.0",
+  "docs": "https://github.com/your-username/udi-lg-thinq-poly",
+  "type": "python3",
+  "executable": "lg_thinq.py",
+  "install": "install.sh",
+  "description": "LG ThinQ smart appliances and webOS TVs for UDI eisy / Polyglot v3 (Python).",
+  "profile_version": 18,
+  "isyVersion": "5.3.0"
+}

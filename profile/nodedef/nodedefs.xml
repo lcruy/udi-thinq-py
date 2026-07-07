@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodeDefs>
+
+  <nodeDef id="LG_THINQ_CTL" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_DEVCOUNT"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DISCOVER"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_AC" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"      editor="I_ONOFF"/>
+      <st id="CLITEMP" editor="I_TEMP_F"/>
+      <st id="CLISPH"  editor="I_TEMP_F"/>
+      <st id="CLISPC"  editor="I_TEMP_F"/>
+      <st id="GV1"     editor="I_ACMODE"/>
+      <st id="GV2"     editor="I_FANSPEED"/>
+      <st id="GV_KWH"      editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON"  editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR"     editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+        <cmd id="SET_TEMP_COOL"><p id="value" editor="I_TEMP_F" init="CLISPC"/></cmd>
+        <cmd id="SET_TEMP_HEAT"><p id="value" editor="I_TEMP_F" init="CLISPH"/></cmd>
+        <cmd id="SET_MODE"><p id="value" editor="I_ACMODE" init="GV1"/></cmd>
+        <cmd id="SET_FANSPEED"><p id="value" editor="I_FANSPEED" init="GV2"/></cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_AC_COOLONLY" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"      editor="I_ONOFF"/>
+      <st id="CLITEMP" editor="I_TEMP_F"/>
+      <st id="CLISPC"  editor="I_TEMP_F"/>
+      <st id="GV1"     editor="I_ACMODE_COOLONLY"/>
+      <st id="GV2"     editor="I_FANSPEED"/>
+      <st id="GV_KWH"      editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON"  editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR"     editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+        <cmd id="SET_TEMP_COOL"><p id="value" editor="I_TEMP_F" init="CLISPC"/></cmd>
+        <cmd id="SET_MODE"><p id="value" editor="I_ACMODE_COOLONLY" init="GV1"/></cmd>
+        <cmd id="SET_FANSPEED"><p id="value" editor="I_FANSPEED" init="GV2"/></cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_WASHER" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV1" editor="I_RUNSTATE"/>
+      <st id="GV2" editor="I_MINUTES"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="START"/>
+        <cmd id="PAUSE"/>
+        <cmd id="STOP"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_DRYER" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV1" editor="I_RUNSTATE"/>
+      <st id="GV2" editor="I_MINUTES"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_FRIDGE" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV1" editor="I_FRIDGE_TEMP_F"/>
+      <st id="GV2" editor="I_FREEZER_TEMP_F"/>
+      <st id="GV3" editor="I_ONOFF"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="QUERY"/>
+        <cmd id="SET_FRIDGE_TEMP"><p id="value" editor="I_FRIDGE_TEMP_F" init="GV1"/></cmd>
+        <cmd id="SET_FREEZER_TEMP"><p id="value" editor="I_FREEZER_TEMP_F" init="GV2"/></cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_DISHWASHER" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV1" editor="I_RUNSTATE"/>
+      <st id="GV2" editor="I_MINUTES"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_AIRPURIFIER" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV1" editor="I_RAW"/>
+      <st id="GV2" editor="I_RAW"/>
+      <st id="GV3" editor="I_RAW"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_TV" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"   editor="I_ONOFF"/>
+      <st id="VOLM" editor="I_VOLUME"/>
+      <st id="GV1"  editor="I_ONOFF"/>
+      <st id="GV2"  editor="I_TVINPUT"/>
+      <st id="GV3"  editor="I_TVAPP"/>
+      <st id="ERR"  editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="BRT"/>
+        <cmd id="DIM"/>
+        <cmd id="MUTE"/>
+        <cmd id="QUERY"/>
+        <cmd id="CH_UP"/>
+        <cmd id="CH_DOWN"/>
+        <cmd id="MEDIA_PLAY"/>
+        <cmd id="MEDIA_PAUSE"/>
+        <cmd id="MEDIA_STOP"/>
+        <cmd id="SET_VOLUME"><p id="value" editor="I_VOLUME" init="VOLM"/></cmd>
+        <cmd id="SET_INPUT"><p id="value" editor="I_TVINPUT" init="GV2"/></cmd>
+        <cmd id="LAUNCH_APP"><p id="value" editor="I_TVAPPID"/></cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="LG_GENERIC" nls="en_us">
+    <editors/>
+    <sts>
+      <st id="ST"  editor="I_ONOFF"/>
+      <st id="GV_KWH" editor="I_KWH"/>
+      <st id="GV_KWH_YEST" editor="I_KWH"/>
+      <st id="GV_KWH_MON" editor="I_KWH"/>
+      <st id="GV_KWH_LMON" editor="I_KWH"/>
+      <st id="ERR" editor="I_ONOFF"/>
+    </sts>
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="DON"/>
+        <cmd id="DOF"/>
+        <cmd id="QUERY"/>
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+</nodeDefs>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<editors>
+  <editor id="I_ONOFF">
+    <range uom="2" subset="0,1" nls="ONOFF"/>
+  </editor>
+  <editor id="I_TEMP_F">
+    <range uom="17" min="-40" max="250" step="1" prec="1"/>
+  </editor>
+  <editor id="I_FRIDGE_TEMP_F">
+    <range uom="17" min="33" max="43" step="1" prec="1"/>
+  </editor>
+  <editor id="I_FREEZER_TEMP_F">
+    <range uom="17" min="-7" max="5" step="1" prec="1"/>
+  </editor>
+  <editor id="I_DEVCOUNT">
+    <range uom="56" min="0" max="100" step="1" prec="0"/>
+  </editor>
+  <editor id="I_RAW">
+    <range uom="56" min="0" max="9999" step="1" prec="0"/>
+  </editor>
+  <editor id="I_MINUTES">
+    <range uom="45" min="0" max="999" step="1" prec="0"/>
+  </editor>
+  <editor id="I_ACMODE">
+    <range uom="25" subset="0,1,2,3,4" nls="ACMODE"/>
+  </editor>
+  <editor id="I_ACMODE_COOLONLY">
+    <range uom="25" subset="0,2,3,4" nls="ACMODE"/>
+  </editor>
+  <editor id="I_FANSPEED">
+    <range uom="25" subset="0,1,2,3,4" nls="FANSPEED"/>
+  </editor>
+  <editor id="I_RUNSTATE">
+    <range uom="25" subset="0,1,2,3,4" nls="RUNSTATE"/>
+  </editor>
+  <editor id="I_VOLUME">
+    <range uom="56" min="0" max="100" step="1" prec="0"/>
+  </editor>
+  <editor id="I_TVINPUT">
+    <range uom="25" subset="0,1,2,3,4,5,6,7" nls="TVINPUT"/>
+  </editor>
+  <editor id="I_TVAPP">
+    <range uom="25" subset="0,1,2,3,4,5,6,7,8,9,10,11" nls="TVAPP"/>
+  </editor>
+  <editor id="I_TVAPPID">
+    <range uom="145" min="0" max="0"/>
+  </editor>
+  <editor id="I_KWH">
+    <range uom="33" min="0" max="99999" step="1" prec="3"/>
+  </editor>
+</editors>
